@@ -1,0 +1,6 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom gentle glam touches */
+body { background: #FFF8FB; }
